@@ -1,3 +1,3 @@
 #!/bin/bash
-qs -c noctalia-shell ipc --any-display call darkMode setDark
+noctalia msg theme-mode-set dark
 

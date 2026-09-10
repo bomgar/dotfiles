@@ -263,7 +263,7 @@ layout {
 // See the binds section below for more spawn examples.
 
 //spawn-sh-at-startup "waybar -c ~/.config/waybar/config-niri"
-spawn-at-startup "qs" "-c" "noctalia-shell" "--no-duplicate"
+spawn-at-startup "noctalia"
 spawn-at-startup "nm-applet"
 
 environment {
@@ -343,9 +343,9 @@ binds {
   // Suggested binds for running programs: terminal, app launcher, screen locker.
   Mod+Return hotkey-overlay-title="Open a Terminal" { spawn "ghostty"; }
   //Mod+D hotkey-overlay-title="Run an Application: fuzzel" { spawn "fuzzel"; }
-  Mod+D { spawn-sh "qs -c noctalia-shell ipc call launcher toggle"; }
+  Mod+D { spawn-sh "noctalia msg panel-toggle launcher"; }
   //Ctrl+Alt+L hotkey-overlay-title="Lock the Screen: swaylock" { spawn "swaylock"; }
-  Ctrl+Alt+L { spawn-sh "qs -c noctalia-shell ipc call lockScreen lock"; }
+  Ctrl+Alt+L { spawn-sh "noctalia msg session lock"; }
 
   // You can also use a shell. Do this if you need pipes, multiple commands, etc.
   // Note: the entire command goes as a single argument in the end.
@@ -358,14 +358,14 @@ binds {
   //XF86AudioMute        allow-when-locked=true { spawn "wpctl" "set-mute" "@DEFAULT_AUDIO_SINK@" "toggle"; }
   //XF86AudioMicMute     allow-when-locked=true { spawn "wpctl" "set-mute" "@DEFAULT_AUDIO_SOURCE@" "toggle"; }
   // Audio & Brightness
-  XF86AudioRaiseVolume { spawn "qs" "-c" "noctalia-shell" "ipc" "call" "volume" "increase"; }
-  XF86AudioLowerVolume { spawn "qs" "-c" "noctalia-shell" "ipc" "call" "volume" "decrease"; }
-  XF86AudioMute { spawn "qs" "-c" "noctalia-shell" "ipc" "call" "volume" "muteOutput"; }
-  XF86MonBrightnessUp { spawn "qs" "-c" "noctalia-shell" "ipc" "call" "brightness" "increase"; }
-  XF86MonBrightnessDown { spawn "qs" "-c" "noctalia-shell" "ipc" "call" "brightness" "decrease"; }
+  XF86AudioRaiseVolume { spawn "noctalia" "msg" "volume-up"; }
+  XF86AudioLowerVolume { spawn "noctalia" "msg" "volume-down"; }
+  XF86AudioMute { spawn "noctalia" "msg" "volume-mute"; }
+  XF86MonBrightnessUp { spawn "noctalia" "msg" "brightness-up"; }
+  XF86MonBrightnessDown { spawn "noctalia" "msg" "brightness-down"; }
 
   // Mod+Shift+Escape allow-when-locked=true { spawn "systemctl" "suspend"; }
-  Mod+Shift+Escape allow-when-locked=true { spawn "qs" "-c" "noctalia-shell" "ipc" "call" "sessionMenu" "lockAndSuspend"; }
+  Mod+Shift+Escape allow-when-locked=true { spawn "noctalia" "msg" "session" "lock-and-suspend"; }
 
   // Open/close the Overview: a zoomed-out view of workspaces and windows.
   // You can also move the mouse into the top-left hot corner,
