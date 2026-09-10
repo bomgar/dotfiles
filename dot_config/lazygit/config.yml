@@ -1,9 +1,9 @@
 os:
   editPreset: 'nvim'
 git:
-  pagers:
+  diffRenderers:
     - colorArg: always
-      pager: delta --paging=never
+      command: delta --paging=never
   log:
     showWholeGraph: true
 services:
