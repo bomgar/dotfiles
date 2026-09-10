@@ -1,2 +1,2 @@
 #!/bin/bash
-sudo pacman -Sy && sudo snapper -c root create --cleanup-algorithm=number --description yay --command "sudo -u phaun yay"
+sudo pacman -Sy && sudo snapper -c root create --cleanup-algorithm=number --description yay --command "sudo pacman -Syyu"
