@@ -9,7 +9,7 @@ font-feature = "zero"
 
 window-decoration = false
 
-window-padding-x = 10
+window-padding-x = 5
 window-padding-y = 8
 window-padding-balance = true
 
