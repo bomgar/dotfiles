@@ -19,6 +19,5 @@ gui:
       - '#575279'
     searchingActiveBorderColor:
       - '#ea9d34'
-
-  authorColors:
-    '*': '#286983'
+    authorColors:
+      '*': '#286983'
