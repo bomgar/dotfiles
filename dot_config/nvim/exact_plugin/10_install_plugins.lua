@@ -13,7 +13,6 @@ vim.pack.add({
 	{src = "https://github.com/rose-pine/neovim", name = "rose-pine"},
   "https://github.com/folke/which-key.nvim",
   "https://github.com/folke/snacks.nvim",
-  "https://github.com/nvim-lualine/lualine.nvim",
   "https://github.com/b0o/SchemaStore.nvim",
   "https://github.com/folke/lazydev.nvim",
   "https://github.com/neovim/nvim-lspconfig",

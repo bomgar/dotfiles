@@ -2,6 +2,16 @@
 require("mini.icons").setup({})
 MiniIcons.mock_nvim_web_devicons()
 
+-- mini.statusline
+require("mini.statusline").setup({})
+
+vim.api.nvim_create_autocmd("FileType", {
+  pattern = { "dashboard", "snacks_dashboard" },
+  callback = function(ev)
+    vim.b[ev.buf].ministatusline_disable = true
+  end,
+})
+
 -- mini.indentscope
 require("mini.indentscope").setup({})
 
