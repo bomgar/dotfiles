@@ -34,6 +34,9 @@ require("snacks").setup({
 		matcher = {
 			frecency = true,
 		}
+	},
+	image = {
+		enabled = true,
 	}
 })
 
