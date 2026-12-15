@@ -20,4 +20,7 @@
     type = "file"
     url = "https://raw.githubusercontent.com/bomgar/rose-pine-fuzzel/refs/heads/main/themes/rose-pine-dawn.ini"
     refreshPeriod = "168h"
-
+[".config/ghostty/shaders/cursor_warp.glsl"]
+    type = "file"
+    url = "https://raw.githubusercontent.com/sahaj-b/cursor-shaders/refs/heads/main/ghostty/cursor_warp.glsl"
+    refreshPeriod = "168h"
