@@ -1,6 +1,7 @@
 -- Snacks setup
 require("snacks").setup({
 	styles = {},
+	terminal = { shell = "fish" },
 	bigfile = { enabled = true },
 	notifier = { enabled = true },
 	quickfile = { enabled = true },
