@@ -9,6 +9,129 @@ font-feature = "zero"
 
 window-decoration = false
 
+window-padding-x = 10
+window-padding-y = 8
+window-padding-balance = true
+
 mouse-hide-while-typing = true
 
 app-notifications = false
+
+# ---------------------------------------------------------------------------
+# Zellij-style keybinds (splits = panes, tabs = tabs)
+# ---------------------------------------------------------------------------
+
+# Always-on navigation
+keybind = alt+h=goto_split:left
+keybind = alt+j=goto_split:down
+keybind = alt+k=goto_split:up
+keybind = alt+l=goto_split:right
+keybind = alt+left=goto_split:left
+keybind = alt+down=goto_split:down
+keybind = alt+up=goto_split:up
+keybind = alt+right=goto_split:right
+keybind = alt+bracket_left=previous_tab
+keybind = alt+bracket_right=next_tab
+keybind = alt+i=move_tab:-1
+keybind = alt+o=move_tab:1
+
+# Mode switches
+keybind = alt+p=activate_key_table:pane
+keybind = alt+t=activate_key_table:tab
+keybind = alt+n=activate_key_table:resize
+
+# --- Pane mode (alt+p) ---
+keybind = pane/
+keybind = pane/catch_all=ignore
+keybind = pane/escape=deactivate_key_table
+keybind = pane/enter=deactivate_key_table
+keybind = pane/alt+p=deactivate_key_table
+keybind = pane/h=goto_split:left
+keybind = pane/j=goto_split:down
+keybind = pane/k=goto_split:up
+keybind = pane/l=goto_split:right
+keybind = pane/left=goto_split:left
+keybind = pane/down=goto_split:down
+keybind = pane/up=goto_split:up
+keybind = pane/right=goto_split:right
+keybind = pane/p=goto_split:next
+keybind = pane/n=new_split:auto
+keybind = chain=deactivate_key_table
+keybind = pane/d=new_split:down
+keybind = chain=deactivate_key_table
+keybind = pane/r=new_split:right
+keybind = chain=deactivate_key_table
+keybind = pane/x=close_surface
+keybind = chain=deactivate_key_table
+keybind = pane/f=toggle_split_zoom
+keybind = chain=deactivate_key_table
+keybind = pane/c=prompt_surface_title
+keybind = chain=deactivate_key_table
+
+# --- Tab mode (alt+t) ---
+keybind = tab/
+keybind = tab/catch_all=ignore
+keybind = tab/escape=deactivate_key_table
+keybind = tab/enter=deactivate_key_table
+keybind = tab/alt+t=deactivate_key_table
+keybind = tab/h=previous_tab
+keybind = tab/k=previous_tab
+keybind = tab/left=previous_tab
+keybind = tab/up=previous_tab
+keybind = tab/l=next_tab
+keybind = tab/j=next_tab
+keybind = tab/right=next_tab
+keybind = tab/down=next_tab
+keybind = tab/tab=last_tab
+keybind = tab/n=new_tab
+keybind = chain=deactivate_key_table
+keybind = tab/x=close_tab
+keybind = chain=deactivate_key_table
+keybind = tab/r=prompt_tab_title
+keybind = chain=deactivate_key_table
+keybind = tab/1=goto_tab:1
+keybind = chain=deactivate_key_table
+keybind = tab/2=goto_tab:2
+keybind = chain=deactivate_key_table
+keybind = tab/3=goto_tab:3
+keybind = chain=deactivate_key_table
+keybind = tab/4=goto_tab:4
+keybind = chain=deactivate_key_table
+keybind = tab/5=goto_tab:5
+keybind = chain=deactivate_key_table
+keybind = tab/6=goto_tab:6
+keybind = chain=deactivate_key_table
+keybind = tab/7=goto_tab:7
+keybind = chain=deactivate_key_table
+keybind = tab/8=goto_tab:8
+keybind = chain=deactivate_key_table
+keybind = tab/9=goto_tab:9
+keybind = chain=deactivate_key_table
+
+# --- Resize mode (alt+n) ---
+keybind = resize/
+keybind = resize/catch_all=ignore
+keybind = resize/escape=deactivate_key_table
+keybind = resize/enter=deactivate_key_table
+keybind = resize/alt+n=deactivate_key_table
+keybind = resize/h=resize_split:left,20
+keybind = resize/j=resize_split:down,20
+keybind = resize/k=resize_split:up,20
+keybind = resize/l=resize_split:right,20
+keybind = resize/left=resize_split:left,20
+keybind = resize/down=resize_split:down,20
+keybind = resize/up=resize_split:up,20
+keybind = resize/right=resize_split:right,20
+keybind = resize/shift+h=resize_split:right,20
+keybind = resize/shift+j=resize_split:up,20
+keybind = resize/shift+k=resize_split:down,20
+keybind = resize/shift+l=resize_split:left,20
+keybind = resize/equal=equalize_splits
+
+# ---------------------------------------------------------------------------
+# Compact tab bar
+# ---------------------------------------------------------------------------
+window-theme = ghostty
+gtk-wide-tabs = false
+gtk-toolbar-style = flat
+gtk-custom-css = tabbar.css

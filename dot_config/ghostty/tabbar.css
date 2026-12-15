@@ -1,0 +1,31 @@
+/* Compact libadwaita tab bar */
+tabbar .box {
+  min-height: 0;
+  padding: 2px 4px;
+}
+tabbar tabbox {
+  padding: 0;
+}
+tabbar tab {
+  min-height: 22px;
+  padding: 0 4px;
+}
+tabbar tab label {
+  font-size: 0.85em;
+}
+tabbar tab button.image-button {
+  min-height: 16px;
+  min-width: 16px;
+  padding: 0;
+}
+tabbar .start-action button,
+tabbar .end-action button {
+  min-height: 22px;
+  min-width: 22px;
+  padding: 0;
+}
+
+/* Thin divider between tab bar and terminal */
+tabbar .box {
+  border-bottom: 1px solid alpha(currentColor, 0.15);
+}
