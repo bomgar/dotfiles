@@ -11,7 +11,7 @@ tabbar tab {
   padding: 0 4px;
 }
 tabbar tab label {
-  font-size: 0.85em;
+  font-size: 1.075em;
 }
 tabbar tab button.image-button {
   min-height: 16px;
