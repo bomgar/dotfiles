@@ -3,7 +3,7 @@
 theme = light:Rose Pine Dawn,dark:Rose Pine
 
 font-family = "JetBrains Mono"
-font-size = 12
+font-size = 13
 font-feature = "calt"
 font-feature = "zero"
 
