@@ -132,7 +132,7 @@ keybind = resize/equal=equalize_splits
 # Compact tab bar
 # ---------------------------------------------------------------------------
 window-theme = ghostty
-gtk-wide-tabs = false
+gtk-wide-tabs = true
 gtk-toolbar-style = flat
 gtk-custom-css = tabbar.css
 
