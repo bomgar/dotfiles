@@ -35,7 +35,6 @@ vim.pack.add({
   "https://github.com/cespare/vim-toml",
   "https://github.com/nvim-mini/mini.nvim",
   "https://github.com/nvim-neotest/neotest",
-  "https://github.com/antoinemadec/FixCursorHold.nvim",
   "https://github.com/haydenmeade/neotest-jest",
   "https://github.com/rouge8/neotest-rust",
   "https://github.com/nvim-neotest/nvim-nio",
