@@ -25,7 +25,7 @@ require("blink.cmp").setup({
   sources = {
     default = { "lsp", "path", "snippets", "buffer" },
     per_filetype = {
-      sql = { "snippets", "dadbod", "buffer" },
+      sql = { "snippets", "buffer" },
     },
     providers = {
     },
