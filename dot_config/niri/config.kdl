@@ -341,7 +341,8 @@ binds {
   Mod+Shift+Slash { show-hotkey-overlay; }
 
   // Suggested binds for running programs: terminal, app launcher, screen locker.
-  Mod+Return hotkey-overlay-title="Open a Terminal" { spawn "ghostty"; }
+  // Mod+Return hotkey-overlay-title="Open a Terminal" { spawn "ghostty"; }
+  Mod+Return hotkey-overlay-title="Open a Terminal" { spawn "kitty"; }
   //Mod+D hotkey-overlay-title="Run an Application: fuzzel" { spawn "fuzzel"; }
   Mod+D { spawn-sh "noctalia msg panel-toggle launcher"; }
   //Ctrl+Alt+L hotkey-overlay-title="Lock the Screen: swaylock" { spawn "swaylock"; }
@@ -630,6 +631,7 @@ window-rule {
 
 window-rule {
   match app-id="ghostty"
+  match app-id="kitty"
   open-maximized-to-edges true
 }
 
