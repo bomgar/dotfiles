@@ -24,3 +24,11 @@
     type = "file"
     url = "https://raw.githubusercontent.com/sahaj-b/cursor-shaders/refs/heads/main/ghostty/cursor_warp.glsl"
     refreshPeriod = "168h"
+[".config/kitty/dark-theme.auto.conf"]
+    type = "file"
+    url = "https://raw.githubusercontent.com/rose-pine/kitty/refs/heads/main/dist/rose-pine.conf"
+    refreshPeriod = "168h"
+[".config/kitty/light-theme.auto.conf"]
+    type = "file"
+    url = "https://raw.githubusercontent.com/rose-pine/kitty/refs/heads/main/dist/rose-pine-dawn.conf"
+    refreshPeriod = "168h"
