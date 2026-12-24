@@ -32,6 +32,7 @@ vim.pack.add({
   "https://github.com/towolf/vim-helm",
   "https://github.com/NoahTheDuke/vim-just",
   "https://github.com/MeanderingProgrammer/render-markdown.nvim",
+  "https://github.com/hat0uma/csvview.nvim",
   "https://github.com/cespare/vim-toml",
   "https://github.com/nvim-mini/mini.nvim",
   "https://github.com/nvim-neotest/neotest",
