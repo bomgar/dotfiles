@@ -48,4 +48,5 @@ vim.pack.add({
   "https://github.com/kylechui/nvim-surround",
   "https://github.com/folke/trouble.nvim",
   "https://github.com/dlyongemallo/diffview-plus.nvim",
+  "https://github.com/emrearmagan/atlas.nvim",
 })
